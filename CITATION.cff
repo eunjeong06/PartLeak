@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "PartLeak: part-level leakage diagnosis for synthetic face images"
+authors:
+  - family-names: Jang
+    given-names: Eun-Jung
+  - family-names: Oh
+    given-names: Jun-Hyoung
+license: MIT
+preferred-citation:
+  type: article
+  title: "Part-level attribution of identity leakage in synthetic faces"
+  authors:
+    - family-names: Jang
+      given-names: Eun-Jung
+    - family-names: Oh
+      given-names: Jun-Hyoung
+  year: 2026
+repository-code: "https://github.com/eunjeong06/PartLeak"

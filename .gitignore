@@ -1,0 +1,23 @@
+# never commit images, features or models
+*.png
+!docs/*.png
+*.jpg
+*.jpeg
+*.npz
+*.npy
+*.onnx
+*.task
+*.pth
+*.pkl
+features*/
+partswap*/
+*_sheets/
+src/manifest*.csv
+src/donors.csv
+src/*_log.txt
+src/*_pairs.csv
+src/*_subjects.csv
+src/*_candidates.csv
+src/*_images.csv
+__pycache__/
+*.pyc

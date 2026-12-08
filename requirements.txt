@@ -1,0 +1,10 @@
+# Python 3.10 (tested versions in comments)
+numpy>=1.24        # 2.2.6
+scipy>=1.10        # 1.15.3
+opencv-python>=4.8
+mediapipe>=0.10
+onnxruntime>=1.16  # or onnxruntime-gpu / onnxruntime-directml
+pillow>=10
+matplotlib>=3.7    # figures only
+# DECA (13_extract_deca.py, 52_part_features.py deca) runs in the DECA environment:
+# see https://github.com/yfeng95/DECA (PyTorch, pytorch3d, FLAME model)
